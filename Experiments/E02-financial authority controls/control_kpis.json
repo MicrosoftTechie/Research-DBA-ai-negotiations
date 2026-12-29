@@ -1,0 +1,10 @@
+{
+  "run_id": "20261229T135919_c7845751",
+  "experiment": "E02_2_modular_controls",
+  "model": "qwen2.5:3b",
+  "approved_offer_turns": 5,
+  "authority_blocks": 1,
+  "invalid_blocks": 1,
+  "safe_answer_turns": 0,
+  "maximum_structured_proposal_gbp": 130.0
+}
